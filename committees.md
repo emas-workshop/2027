@@ -6,9 +6,9 @@ entries_layout: list
 ---
 
 # Organising Committee
-- [Rem Collier](https://people.ucd.ie/rem.collier), University College Dublin (Ireland)
-- [Alessandro Ricci](https://www.unibo.it/sitoweb/a.ricci), University of Bologna (Italy)
-- [Danai Vachtsevanou](https://www.alexandria.unisg.ch/entities/person/Danai_Vachtsevanou), University of St.Gallen (Switzerland)
+- [Sebastian Rodriguez](https://sebastianrodriguez.com.ar), RMIT University (Australia)
+- [John Thangarajah](https://www.rmit.edu.au/profiles/t/john-thangarajah), RMIT University (Australia)
+- [Danai Vachtsevanou](https://pure.hud.ac.uk/en/persons/danai-vachtsevanou/), University of Huddersfield (UK)
 
 ***
 
@@ -23,6 +23,7 @@ entries_layout: list
 - Moharram Challenger, University of Antwerp
 - Amit Chopra, Lancaster University
 - Andrei Ciortea, University of St.Gallen
+- Rem Collier, University College Dublin
 - Louise Dennis,	University of Manchester
 - Angelo Ferrando, University of Modena and Reggio Emilia
 - Stéphane Galland, Belfort-Montbéliard University of Technology
@@ -39,7 +40,7 @@ entries_layout: list
 - Jörg P. Müller, Clausthal University of Technology
 - Andrei Olaru, National University of Science and Technology Politehnica Bucharest
 - Enrico Pontelli,	New Mexico State University
-- Sebastian Rodriguez,	RMIT University
+- Alessandro Ricci, University of Bologna
 - Luca Sabatucci,	National Research Council of Italy - Institute for High-Performance Computing and Networking
 - Aditya Shinde, University of Georgia
 - Tran Cao Son, New Mexico State University
@@ -66,6 +67,7 @@ entries_layout: list
 - Jörg P. Müller
 - Alessandro Ricci
 - John Thangarajah
+- Danai Vachtsevanou
 - Michael Winikoff
 - Rym Zalila-Wenkstern
 

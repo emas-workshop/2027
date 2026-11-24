@@ -17,11 +17,11 @@ remote_theme: "mmistakes/so-simple-theme@3.2.0"
 # remote_theme: mmistakes/so-simple-theme
 skin: "/assets/css/skins/default.css"
 locale: en-GB
-title: "The 14th International Workshop on Engineering Multi-Agent Systems (EMAS 2026)"
+title: "The 15th International Workshop on Engineering Multi-Agent Systems (EMAS 2027)"
 description: ""
-baseurl: "/2026" # the subpath of your site, e.g. "/blog"
+baseurl: "/2027" # the subpath of your site, e.g. "/blog"
 url: "https://emas-workshop.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-logo: "/assets/images/emas_2026_logo_cropped.png"
+logo: # e.g. "/assets/images/emas_2027_logo.png"
 date_format: "%B %-d, %Y"
 read_time: # reading time estimates, e.g. true
 words_per_minute: # 200
