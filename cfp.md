@@ -116,4 +116,4 @@ EMAS has a long track record of giving rapid, constructive feedback on early-sta
 
 Papers accepted to the workshop, in their original or extended versions (e.g., for student papers), will be considered for inclusion in the post-proceedings.
 
-To support discussion of emerging ideas, provide opportunities for improvement, ensure a high-quality proceedings volume, and offer authors appropriate publication pathways, a two-stage process is employed: based on the reviewers' assessments, some papers may be recommended for inclusion in the post-proceedings in their current form, while others may be invited to submit revised and extended versions. The post-proceedings will be published in Springer's **Lecture Notes in Artificial Intelligence (LNAI)** series.
+Further information will follow.
