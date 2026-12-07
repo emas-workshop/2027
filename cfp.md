@@ -96,7 +96,7 @@ Submissions should be formatted following the LNCS formatting style which is ava
 
 **Submission link:** coming soon.
 
-For any questions, please, contact: [d.vachtsevanou@hud.ac.uk](mailto:d.vachtsevanou@hud.ac.uk)
+For any questions, please, contact: [emas.organisers@gmail.com](mailto:emas.organisers@gmail.com)
 
 ***
 
