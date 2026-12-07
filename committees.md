@@ -12,17 +12,24 @@ entries_layout: list
 
 ***
 
-# Programme Committee
+# Programme Committee <small>(new members are added daily)</small>
 - Matteo Baldoni, University of Turin
+- Rafael H. Bordini, PUCRS
+- Amit Chopra, Lancaster University
+- Andrei Ciortea, University of St.Gallen
+- Brian Logan, University of Aberdeen & Utrecht University
+- Jörg P. Müller, Clausthal University of Technology
+- Alessandro Ricci, University of Bologna
+- Michael Winikoff, Victoria University of Wellington
+- Rym Zalila-Wenkstern, University of Texas at Dallas
+
+<!-- Remaining PC members, to be re-enabled as they confirm:
 - Cristina 	Baroglio, University of Turin
 - Olivier Boissier, Ecole Nationale Supérieure des Mines de St-Etienne & Institut Henri Fayol
-- Rafael H. Bordini, PUCRS
 - Daniela Briola, University of Milano-Bicocca
 - Samuele	Burattini,	University of Bologna
 - Rafael C. Cardoso, University of Aberdeen
 - Moharram Challenger, University of Antwerp
-- Amit Chopra, Lancaster University
-- Andrei Ciortea, University of St.Gallen
 - Rem Collier, University College Dublin
 - Louise Dennis,	University of Manchester
 - Angelo Ferrando, University of Modena and Reggio Emilia
@@ -34,24 +41,20 @@ entries_layout: list
 - Pooja Jhunjhunwala, Google
 - Timotheus Kampik, Umeå University
 - Jérémy Lemée, University of St.Gallen
-- Brian Logan, University of Aberdeen & Utrecht University
 - Viviana Mascardi, University of Genova
 - Roberto	Micalizio,	University of Turin
-- Jörg P. Müller, Clausthal University of Technology
 - Andrei Olaru, National University of Science and Technology Politehnica Bucharest
 - Enrico Pontelli,	New Mexico State University
-- Alessandro Ricci, University of Bologna
 - Luca Sabatucci,	National Research Council of Italy - Institute for High-Performance Computing and Networking
 - Aditya Shinde, University of Georgia
 - Tran Cao Son, New Mexico State University
 - Alexandru	Sorici, National University of Science and Technology Politehnica Bucharest
 - Gerhard Weiss,	Maastricht University
-- Michael Winikoff, Victoria University of Wellington
 - Prasanth Yadla, Independent Researcher (USA)
 - Elena Yan, Ecole Nationale Supérieure des Mines de St-Etienne
 - Vahid Yazdanpanah, University of Southampton
 - Neil Yorke-Smith, Delft University of Technology
-- Rym Zalila-Wenkstern, University of Texas at Dallas
+-->
 
 ***
 

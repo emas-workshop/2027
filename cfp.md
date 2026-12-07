@@ -22,9 +22,9 @@ entries_layout: list
 
 | Milestone              | Date (AoE, UTC−12)          |
 |------------------------|-----------------------------|
-| Abstract submission    | January 17, 2027            |
-| Paper submission       | January 24, 2027            |
-| Author notification    | March 3, 2027               |
+| Abstract submission    | January 21, 2027            |
+| Paper submission       | January 28, 2027            |
+| Author notification    | March 5, 2027               |
 | Camera-ready submission| March 31, 2027              |
 | Workshop               | May 3–4, 2027               |
 
@@ -36,7 +36,7 @@ Over decades, the Multi-Agent Systems (MAS) community has developed substantial 
 
 Generative and agentic AI is now changing how software is engineered. Coding agents and LLM-based multi-agent systems increasingly take part in specifying, building, testing, repairing, deploying, and maintaining software systems of all kinds. At the same time, these agentic systems are themselves complex software systems. They are often assembled from models, prompts, tools, memory, and orchestration frameworks, and they raise familiar challenges of coordination, reliability, governance, and accountability.
 
-EMAS 2027, with its special theme on **Agents for Software Engineering, Software Engineering for Agents**, aims to bring together the MAS and AI-for-software-engineering communities around this two-way relationship. We welcome contributions that:
+EMAS 2027, with its special theme on **Engineering Multi-Agent Systems in the Age of Generative AI**, aims to bring together the MAS and AI-for-software-engineering communities around a two-way relationship: *agents for software engineering* and *software engineering for agents*. We welcome contributions that:
 
 - apply agents and MAS to the engineering of software and software-intensive systems,
 - apply MAS and agent-oriented software engineering (AOSE) approaches to engineer agentic AI systems,
