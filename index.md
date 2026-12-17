@@ -30,7 +30,7 @@ EMAS 2027 brings together the MAS and AI-for-software-engineering communities to
 | Milestone              | Date (AoE, UTC−12)          |
 |------------------------|-----------------------------|
 | Abstract submission    | January 21, 2027            |
-| Paper submission       | January 28, 2027            |
+| Paper submission       | January 31, 2027            |
 | Author notification    | March 5, 2027               |
 | Camera-ready submission| March 31, 2027              |
 | Workshop               | May 3–4, 2027               |
