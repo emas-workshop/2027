@@ -94,7 +94,7 @@ Authors are encouraged to make their artifacts publicly available.
 
 Submissions should be formatted following the LNCS formatting style which is available via: [http://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines](http://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines)
 
-**Submission link:** [OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/EMAS)
+**Submission link:** [https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/EMAS](https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/EMAS)
 
 For any questions, please, contact: [emas.organisers@gmail.com](mailto:emas.organisers@gmail.com)
 
